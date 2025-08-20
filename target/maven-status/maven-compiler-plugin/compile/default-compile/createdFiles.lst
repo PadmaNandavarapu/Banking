@@ -1,0 +1,4 @@
+pages\DashboardPage.class
+utilis\ConfigReader.class
+pages\TransferPage.class
+pages\LoginPage.class
